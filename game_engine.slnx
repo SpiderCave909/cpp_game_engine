@@ -4,4 +4,5 @@
     <Platform Name="x86" />
   </Configurations>
   <Project Path="game_engine/game_engine.vcxproj" Id="5054a501-d37a-4dc5-9252-a931194131da" />
+  <Project Path="third_party/SDL/VisualC/SDL/SDL.vcxproj" Id="81ce8daf-ebb2-4761-8e45-b71abcca8c68" />
 </Solution>
