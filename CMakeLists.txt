@@ -12,4 +12,4 @@ endif()
 project ("GameEngine")
 
 # Incluya los subproyectos.
-add_subdirectory ("GameEngine")
+add_subdirectory ("game_engine")
