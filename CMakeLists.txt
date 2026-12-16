@@ -9,7 +9,8 @@ if (POLICY CMP0141)
   set(CMAKE_MSVC_DEBUG_INFORMATION_FORMAT "$<IF:$<AND:$<C_COMPILER_ID:MSVC>,$<CXX_COMPILER_ID:MSVC>>,$<$<CONFIG:Debug,RelWithDebInfo>:EditAndContinue>,$<$<CONFIG:Debug,RelWithDebInfo>:ProgramDatabase>>")
 endif()
 
-project ("GameEngine")
+project ("GameEngine" LANGUAGES C CXX)
 
 # Incluya los subproyectos.
+add_subdirectory (third_party/SDL EXECUTABLE_FROM_ALL)
 add_subdirectory ("game_engine")
